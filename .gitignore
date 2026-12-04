@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Env files (never commit secrets)
+.env
+.env.*
+!.env.example
+*.local
+
+# Local-only SQL with credentials
+admin-setup.sql
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
